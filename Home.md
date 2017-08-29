@@ -6,5 +6,5 @@ Welcome to the My-family-organizer wiki!
 * https://github.com/zo0r/react-native-push-notification
 * https://facebook.github.io/jest/docs/en/tutorial-react-native.html
 * https://github.com/airbnb/enzyme
-
+* https://github.com/luggit/react-native-config
 
